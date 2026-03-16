@@ -1,0 +1,295 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+box-sizing:border-box;
+}
+
+body{
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+/* HERO */
+
+.hero{
+padding:80px 20px;
+position: relative;
+}
+
+.hero h1{
+font-size:40px;
+max-width:900px;
+margin:auto;
+line-height:1.3;
+}
+.candles{
+position:absolute;
+display:flex;
+gap:8px;
+opacity:0.25;
+}
+
+.candles::before,
+.candles::after{
+content:"";
+display:block;
+width:10px;
+height:60px;
+background:#22c55e;
+animation:candleMove 4s infinite ease-in-out;
+position:relative;
+}
+
+.candles::after{
+background:#ef4444;
+height:80px;
+animation-delay:1s;
+}
+.top-left{
+top:20px;
+left:50px;
+}
+
+.top-right{
+top:20px;
+right:45px;
+}
+
+.bottom-left{
+bottom:20px;
+left:35px;
+}
+
+.bottom-right{
+bottom:20px;
+right:40px;
+}
+
+.left-side{
+left:0;
+top:60%;
+}
+
+.right-side{
+right:0;
+top:40%;
+}
+@keyframes candleMove{
+
+0%{
+transform:translateY(30px);
+}
+
+50%{
+transform:translateY(-30px);
+}
+
+100%{
+transform:translateY(30px);
+}
+
+}
+
+/* VIDEO */
+
+.video-section{
+padding:40px 20px;
+}
+
+.video-wrapper{
+max-width:850px;
+margin:auto;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 20px 60px rgba(0,0,0,0.6);
+}
+
+/* TIMER */
+
+.clock{
+font-size:60px;
+font-weight:bold;
+color:#facc15;
+animation:pulse 1s infinite;
+margin:20px 0;
+}
+
+@keyframes pulse{
+0%{transform:scale(1)}
+50%{transform:scale(1.05)}
+100%{transform:scale(1)}
+}
+
+/* CTA BUTTON */
+
+.cta-btn{
+background:#22c55e;
+border:none;
+padding:15px 30px;
+font-size:18px;
+cursor:pointer;
+border-radius:8px;
+transition:0.3s;
+}
+
+.cta-btn:hover{
+transform:scale(1.05);
+}
+
+/* LIVE POPUP */
+
+.live-popup{
+position:fixed;
+bottom:20px;
+left:20px;
+background:#111827;
+padding:12px 20px;
+border-radius:10px;
+color:white;
+box-shadow:0 10px 30px rgba(0,0,0,.5);
+font-size:14px;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+margin:100px 0;
+padding:0 20px;
+}
+
+.grid{
+margin:50px 0;
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:15px;
+max-width:280px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* BUY BUTTON */
+
+.buy-btn{
+margin:50px 0;
+background:#22c55e;
+padding:16px 40px;
+font-size:20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+transition:.3s;
+}
+
+.buy-btn:hover{
+transform:scale(1.1);
+}
+
+
+/* ---------------- MOBILE (≤768px) ---------------- */
+
+@media (max-width:768px){
+
+.hero{
+padding:60px 15px;
+}
+
+.hero h1{
+font-size:28px;
+}
+
+.video-section{
+padding:30px 10px;
+}
+
+.video-wrapper iframe{
+height:250px;
+}
+
+.clock{
+font-size:40px;
+}
+
+.grid{
+flex-direction:column;
+align-items:center;
+}
+
+.card{
+max-width:90%;
+}
+
+.cta-btn{
+font-size:16px;
+padding:12px 25px;
+}
+
+.buy-btn{
+font-size:18px;
+padding:14px 30px;
+}
+
+.live-popup{
+left:10px;
+right:10px;
+bottom:10px;
+font-size:13px;
+}
+
+}
+
+
+/* ---------------- TABLET (769px–1024px) ---------------- */
+
+@media (max-width:1024px){
+
+.hero h1{
+font-size:34px;
+}
+
+.video-wrapper iframe{
+height:350px;
+}
+
+.clock{
+font-size:50px;
+}
+
+.card{
+max-width:320px;
+}
+
+}
+
+
+/* ---------------- LARGE SCREENS ---------------- */
+
+@media (min-width:1400px){
+
+.hero h1{
+font-size:48px;
+}
+
+.clock{
+font-size:70px;
+}
+
+.video-wrapper{
+max-width:1000px;
+}
+
+}
